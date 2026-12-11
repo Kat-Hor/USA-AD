@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<!--
+  Original author: Horlacher (LK E1, Abitur 2028)
+  This material was created for Horlacher's own English LK course.
+  Not authorized for redistribution under a different author's name.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Hate U Give — Core Sheet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0A3161; --navy-light:#E7EDF4;
+  --red:#B31942; --red-light:#F7E5EA;
+  --gold:#A9843C; --gold-light:#F5EEDD;
+  --slate:#5B6570; --accent:#4A535D; --accent-light:#E6E8EA;
+  --ink:#132238; --paper:#F0F1F1; --card:#FFFFFF;
+  --border:#DDD8CB; --border-strong:#C8C2AF;
+}
+@page{ size:A4; margin:13mm 13mm 12mm; }
+*{ box-sizing:border-box; }
+body{ margin:0; background:var(--paper); color:var(--ink); font-family:'Inter',sans-serif; font-size:9.6pt; line-height:1.42; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+.sheet{ max-width:880px; margin:0 auto; padding:1.5rem; }
+@media print{ body{ background:#fff; } .sheet{ padding:0; max-width:none; } }
+
+header.mast{ display:flex; align-items:flex-end; justify-content:space-between; gap:1rem; border-bottom:3px solid var(--accent); padding-bottom:0.45rem; margin-bottom:0.8rem; }
+.eyebrow{ font-size:7.5pt; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent); font-weight:600; }
+h1{ font-family:'Source Serif 4',serif; font-size:23pt; color:var(--navy); margin:0; line-height:1.1; }
+.mast-right{ text-align:right; font-size:8pt; color:var(--slate); font-style:italic; }
+
+h2{ font-family:'Source Serif 4',serif; font-size:13pt; color:var(--navy); margin:0 0 0.35rem; padding-bottom:0.15rem; border-bottom:1px solid var(--border-strong); }
+h3{ font-size:7.8pt; text-transform:uppercase; letter-spacing:0.06em; color:var(--accent); margin:0 0 0.2rem; font-weight:600; }
+p{ margin:0 0 0.4rem; }
+section{ margin-bottom:0.75rem; break-inside:avoid; }
+.page-break{ break-before:page; }
+
+.facts{ display:grid; grid-template-columns:repeat(4,1fr); gap:0.4rem; margin-bottom:0.75rem; }
+.fact{ background:var(--accent-light); border-radius:6px; padding:0.35rem 0.55rem; }
+.fact b{ display:block; font-family:'Source Serif 4',serif; font-size:11pt; color:var(--navy); line-height:1.2; }
+.fact span{ font-size:7.6pt; color:var(--slate); }
+
+.two{ display:grid; grid-template-columns:1fr 1fr; gap:0.75rem; }
+.box{ background:#fff; border:1px solid var(--border); border-radius:6px; padding:0.5rem 0.65rem; }
+.box.navy{ border-left:4px solid var(--navy); }
+.box.red{ border-left:4px solid var(--red); }
+.box.gold{ border-left:4px solid var(--gold); }
+.box ul{ margin:0; padding-left:1rem; }
+.box li{ margin-bottom:0.15rem; }
+
+.title-code{ display:flex; gap:3px; margin:0.15rem 0 0.35rem; flex-wrap:wrap; }
+.title-code span{ background:var(--accent); color:#fff; font-family:'Source Serif 4',serif; font-weight:700; font-size:10pt; padding:0.05rem 0.35rem; border-radius:3px; }
+.title-code span em{ font-style:normal; font-weight:400; font-family:'Inter',sans-serif; font-size:7.6pt; opacity:0.9; }
+
+/* plot table */
+table{ width:100%; border-collapse:collapse; font-size:8.9pt; }
+th{ text-align:left; font-size:7.4pt; text-transform:uppercase; letter-spacing:0.05em; color:var(--slate); border-bottom:2px solid var(--border-strong); padding:0.2rem 0.35rem; }
+td{ padding:0.3rem 0.35rem; border-bottom:1px solid var(--border); vertical-align:top; }
+td.part{ width:17%; font-weight:600; color:var(--navy); }
+td.part small{ display:block; font-weight:400; color:var(--slate); font-size:7.6pt; }
+
+/* characters */
+.cast{ display:grid; grid-template-columns:1fr 1fr; gap:0.55rem 0.75rem; }
+.group{ background:#fff; border:1px solid var(--border); border-radius:6px; padding:0.45rem 0.6rem; break-inside:avoid; }
+.group dl{ margin:0; }
+.group dt{ font-weight:600; color:var(--navy); margin-top:0.18rem; }
+.group dd{ margin:0 0 0.1rem; font-size:8.7pt; }
+
+/* themes */
+.themes{ display:grid; grid-template-columns:1fr 1fr; gap:0.5rem 0.75rem; }
+.theme{ background:#fff; border:1px solid var(--border); border-top:3px solid var(--navy); border-radius:6px; padding:0.45rem 0.6rem; break-inside:avoid; }
+.theme:nth-child(even){ border-top-color:var(--red); }
+.theme b{ font-family:'Source Serif 4',serif; font-size:10.5pt; color:var(--navy); display:block; margin-bottom:0.1rem; }
+.theme p{ margin:0; font-size:8.8pt; }
+
+.sym{ display:grid; grid-template-columns:28% 72%; font-size:8.8pt; }
+.sym div{ padding:0.25rem 0.35rem; border-bottom:1px solid var(--border); }
+.sym div:nth-child(odd){ font-weight:600; color:var(--navy); }
+
+.qgrid{ display:grid; grid-template-columns:1fr 1fr; gap:0.35rem 0.6rem; }
+.qgrid .quote{ margin:0; }
+.quote{ border-left:3px solid var(--gold); background:var(--gold-light); padding:0.35rem 0.6rem; margin-bottom:0.35rem; border-radius:0 5px 5px 0; break-inside:avoid; }
+.quote q{ font-family:'Source Serif 4',serif; font-style:italic; font-size:9.4pt; color:var(--navy); quotes:"\201C" "\201D"; }
+.quote .who{ font-size:7.8pt; color:var(--slate); margin-top:0.1rem; }
+
+.note{ font-size:7.6pt; color:var(--slate); }
+footer{ margin-top:0.6rem; text-align:center; font-family:'Source Serif 4',serif; font-style:italic; font-size:8pt; color:var(--slate); border-top:1px solid var(--border); padding-top:0.3rem; }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+<!-- ================= PAGE 1 ================= -->
+<header class="mast">
+  <div>
+    <div class="eyebrow">Core sheet · USA in focus</div>
+    <h1>The Hate U Give</h1>
+  </div>
+  <div class="mast-right">Angie Thomas, 2017<br>LK E1 · Abitur 2028</div>
+</header>
+
+<div class="facts">
+  <div class="fact"><b>Angie Thomas</b><span>born 1988, Jackson, Mississippi</span></div>
+  <div class="fact"><b>2017</b><span>publication; film adaptation 2018</span></div>
+  <div class="fact"><b>5 parts · 26 chapters</b><span>about 13 weeks, from the party to the grand jury decision</span></div>
+  <div class="fact"><b>Starr, 16</b><span>first-person narrator, present tense</span></div>
+</div>
+
+<section>
+  <div class="two">
+    <div class="box navy">
+      <h3>Setting: two worlds</h3>
+      <ul>
+        <li><b>Garden Heights</b> &ndash; fictional poor, mostly Black neighbourhood; gang territory of the King Lords and the Garden Disciples; Maverick's grocery store, Mr. Lewis's barbershop, Khalil's grandmother's house.</li>
+        <li><b>Williamson Prep</b> &ndash; private school 45 minutes away in a rich, mostly white area; Starr is one of only a few Black students.</li>
+        <li><b>Riverton Hills</b> &ndash; Uncle Carlos's gated suburb; a third world between the two.</li>
+      </ul>
+    </div>
+    <div class="box red">
+      <h3>The title: Tupac's THUG LIFE</h3>
+      <div class="title-code">
+        <span>T<em>he</em></span><span>H<em>ate</em></span><span>U</span><span>G<em>ive</em></span>
+        <span>L<em>ittle</em></span><span>I<em>nfants</em></span><span>F<em>*cks</em></span><span>E<em>verybody</em></span>
+      </div>
+      <p style="margin:0;">What society feeds young people &ndash; poverty, racism, violence &ndash; comes back to hurt everyone. Khalil explains it in ch.&nbsp;1; Starr and Maverick return to it in ch.&nbsp;10 and use it to make sense of Khalil's life, King, and the riots.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Plot overview</h2>
+  <table>
+    <tr><th>Part</th><th>What happens</th></tr>
+    <tr><td class="part">Part 1<small>ch. 1&ndash;15</small></td><td>At a party in Garden Heights Starr meets her childhood friend Khalil. On the drive home they are stopped by a white officer (One-Fifteen), who shoots the unarmed Khalil when he opens the car door to check on Starr. Starr keeps her role as the only witness secret, even at Williamson. Police interview (ch. 6), Khalil's funeral and April Ofrah's invitation to speak out (ch. 8), riots in Garden Heights (ch. 9). Maverick helps DeVante leave the King Lords; Uncle Carlos is put on leave after hitting Cruise; Starr fights with Hailey and tells the DA what happened. The family decides to move out.</td></tr>
+    <tr><td class="part">Part 2<small>ch. 16&ndash;19</small></td><td>Starr gives a national TV interview and says that, whatever Khalil did, the shooting was not justified. She gets support but also threats from King. She tells Chris the truth at the prom. After shots and a brick hit the Carters' house, she nearly backs out &ndash; but testifies before the grand jury, protected by the Cedar Grove King Lords.</td></tr>
+    <tr><td class="part">Part 3<small>ch. 20 &middot; 8 weeks</small></td><td>Hailey says the officer did everyone a favour; Starr hits her and is suspended. Maverick gets King Lords and Garden Disciples to agree to a truce.</td></tr>
+    <tr><td class="part">Part 4<small>ch. 21 &middot; 10 weeks</small></td><td>Seven's birthday and graduation party brings both of Starr's worlds together. Iesha warns that King will take revenge.</td></tr>
+    <tr><td class="part">Part 5<small>ch. 22&ndash;26 &middot; 13 weeks</small></td><td>The family now lives in the suburbs. Starr, Seven and Chris rescue a beaten DeVante from King's house; the grand jury does not indict Cruise. Riots: Starr speaks to the crowd and throws a tear gas canister back at the police. The store is set on fire; Mr. Lewis and Maverick tell the police that King did it, and DeVante offers to testify against him. Starr promises Khalil never to be silent.</td></tr>
+  </table>
+</section>
+
+
+<section>
+  <h2>Key quotations</h2>
+  <div class="qgrid">
+  <div class="quote"><q>It's dope to be black until it's hard to be black.</q><div class="who">Starr about her white classmates at Williamson</div></div>
+  <div class="quote"><q>Brave doesn't mean you're not scared, Starr. It means you go on even though you're scared.</q><div class="who">Lisa to Starr</div></div>
+  <div class="quote"><q>What's the point of having a voice if you're gonna be silent in those moments you shouldn't be?</q><div class="who">Starr</div></div>
+  <div class="quote"><q>I'll never forget. I'll never give up. I'll never be quiet.</q><div class="who">Starr's promise to Khalil, final chapter</div></div>
+  </div>
+</section>
+
+<!-- ================= PAGE 2 ================= -->
+<div class="page-break"></div>
+<section>
+  <h2>Characters</h2>
+  <div class="cast">
+    <div class="group">
+      <h3>The Carters</h3>
+      <dl>
+        <dt>Starr Carter</dt><dd>16, narrator; basketball player and sneakerhead; torn between her two worlds, she moves from silence to speaking out.</dd>
+        <dt>Maverick &ldquo;Big Mav&rdquo; Carter</dt><dd>father; ex-King Lord who served three years in prison for King; owns the grocery store; proud, protective, believes in Black self-help.</dd>
+        <dt>Lisa Carter</dt><dd>mother; nurse; practical and caring, wants her children out of Garden Heights.</dd>
+        <dt>Seven</dt><dd>Starr's older half-brother (son of Maverick and Iesha); lives with King; gives up his college plans to protect his sisters &ndash; until Maverick talks him out of it.</dd>
+        <dt>Sekani</dt><dd>Starr's little brother, whom the family tries to protect.</dd>
+      </dl>
+    </div>
+    <div class="group">
+      <h3>Khalil's family</h3>
+      <dl>
+        <dt>Khalil Harris</dt><dd>Starr's childhood friend; sold drugs to pay off his mother's debt to King, but never joined a gang; unarmed when shot (his &ldquo;gun&rdquo; was a hairbrush).</dd>
+        <dt>Brenda</dt><dd>Khalil's mother; addicted to drugs, often absent.</dd>
+        <dt>Ms. Rosalie</dt><dd>Khalil's grandmother; looked after Starr and Sekani; has cancer and lost her job.</dd>
+        <dt>Cameron &amp; Tammy</dt><dd>Khalil's younger brother and his aunt.</dd>
+        <dt>Natasha</dt><dd>childhood friend of Starr and Khalil, shot at ten in a gang-related shootout; Starr still has nightmares about her.</dd>
+      </dl>
+    </div>
+    <div class="group">
+      <h3>King's household</h3>
+      <dl>
+        <dt>King</dt><dd>leader of the King Lords; controls the neighbourhood through violence; abuses Iesha and Seven.</dd>
+        <dt>Iesha</dt><dd>Seven's and Kenya's mother; King's partner; in the end helps Starr and Seven get DeVante out.</dd>
+        <dt>Kenya</dt><dd>Seven's half-sister (King's daughter); loud and loyal; pushes Starr to speak up for Khalil.</dd>
+        <dt>Lyric</dt><dd>Kenya's younger sister.</dd>
+      </dl>
+    </div>
+    <div class="group">
+      <h3>Williamson Prep</h3>
+      <dl>
+        <dt>Chris</dt><dd>Starr's white, wealthy boyfriend; patient and supportive; learns to see her whole life.</dd>
+        <dt>Maya</dt><dd>Asian American friend; experiences Hailey's racism too and finally stands with Starr.</dd>
+        <dt>Hailey</dt><dd>white friend; dismisses racism, sides with the officer &ndash; their friendship ends.</dd>
+        <dt>Remy &amp; Jess</dt><dd>Hailey's brother, who organises a fake &ldquo;protest&rdquo; to skip class; Jess, a friend who refuses to join.</dd>
+      </dl>
+    </div>
+    <div class="group">
+      <h3>Garden Heights</h3>
+      <dl>
+        <dt>DeVante</dt><dd>young King Lord who steals from King and hides with the Carters and Carlos; has feelings for Kenya; in the end offers to testify against King.</dd>
+        <dt>Mr. Lewis</dt><dd>barber and war veteran; names King on TV, is beaten up, and later tells the police that King set the store on fire.</dd>
+        <dt>Mr. Reuben &amp; Tim</dt><dd>restaurant owner and his nephew; Tim helps get the kids out of the burning store.</dd>
+        <dt>Goon</dt><dd>Cedar Grove King Lord who protects Starr and drives her friends to safety.</dd>
+      </dl>
+    </div>
+    <div class="group">
+      <h3>Police, justice, activism</h3>
+      <dl>
+        <dt>Uncle Carlos</dt><dd>Lisa's brother; police detective who lives in Riverton Hills; was a father figure while Maverick was in prison; caught between his job and his family.</dd>
+        <dt>Officer Brian Cruise Jr. (&ldquo;One-Fifteen&rdquo;)</dt><dd>the officer who shoots Khalil; Starr refers to him by his badge number.</dd>
+        <dt>Detectives Gomez &amp; Wilkes</dt><dd>question Starr and focus on Khalil instead of the officer.</dd>
+        <dt>April Ofrah</dt><dd>lawyer and activist (<i>Just Us for Justice</i>); represents Starr and encourages her to speak.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+
+<div class="page-break"></div>
+<section>
+  <div class="two">
+    <div class="box gold">
+      <h3>Narrative perspective &amp; language</h3>
+      <ul>
+        <li>First-person narrator, present tense: we only know what Starr sees, feels and remembers &ndash; the reader becomes the witness.</li>
+        <li>Mix of African American Vernacular English and Standard English; Starr <b>code-switches</b> between &ldquo;Garden Heights Starr&rdquo; and &ldquo;Williamson Starr&rdquo;.</li>
+        <li>Flashbacks (Natasha, childhood with Khalil) and pop-culture references (Tupac, Fresh Prince, Jordans).</li>
+      </ul>
+    </div>
+    <div class="box navy">
+      <h3>Background: real cases</h3>
+      <ul>
+        <li><b>Oscar Grant</b> (2009) &ndash; the shooting that made Angie Thomas start the story.</li>
+        <li><b>Emmett Till</b> (1955) &ndash; Starr's Tumblr post about him ends her friendship with Hailey.</li>
+        <li>Trayvon Martin, Eric Garner, Michael Brown, Tamir Rice &ndash; the cases behind #BlackLivesMatter.</li>
+        <li>Black Panthers' <b>Ten-Point Program</b> &ndash; Maverick made his children learn it.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PAGE 3 ================= -->
+<section style="margin-top:0.7rem;">
+  <h2>Themes</h2>
+  <div class="themes">
+    <div class="theme"><b>Identity &amp; double life</b><p>Starr splits herself into &ldquo;Garden Heights Starr&rdquo; and &ldquo;Williamson Starr&rdquo; to belong in both worlds; her development is about becoming one person.</p></div>
+    <div class="theme"><b>Racism &amp; police violence</b><p>Khalil is judged as a &ldquo;thug&rdquo; and drug dealer; the police and the media focus on the victim, not the officer. Structural racism, not just individual prejudice (Hailey).</p></div>
+    <div class="theme"><b>Voice, silence &amp; activism</b><p>From silence out of fear to the TV interview, the grand jury and her speech at the protest: speaking up is dangerous &ndash; and necessary.</p></div>
+    <div class="theme"><b>Community, poverty &amp; gangs</b><p>The THUG LIFE cycle: poverty, drugs and gangs (King) trap young people like Khalil and DeVante; the community also protects and stands up (Mr. Lewis, the truce, the testimony).</p></div>
+    <div class="theme"><b>Family &amp; loyalty</b><p>Strong, imperfect family; the rivalry Maverick &ndash; Carlos; Seven between two families; loyalty to Khalil vs. loyalty to the family's safety.</p></div>
+    <div class="theme"><b>Media &amp; representation</b><p>Who tells Khalil's story? TV reports, the officer's father, Starr's blog &ldquo;The Khalil I Know&rdquo; and her interview compete for the truth.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Symbols &amp; motifs</h2>
+  <div class="sym">
+    <div>THUG LIFE</div><div>the title and the novel's central idea: a society that hurts children is hurt in return.</div>
+    <div>Hairbrush</div><div>the object the police claim was a gun &ndash; the gap between what was seen and what was feared.</div>
+    <div>Grey bandana</div><div>King lays it on Khalil's coffin to claim him for the King Lords; Ms. Rosalie throws it back.</div>
+    <div>Maverick's roses</div><div>his garden in Garden Heights, an echo of Tupac's &ldquo;The Rose That Grew from Concrete&rdquo;: growth despite the conditions.</div>
+    <div>The store &amp; &ldquo;Black Owned&rdquo;</div><div>Black self-reliance and community; spared by the rioters, burned by King.</div>
+    <div>Ten-Point Program</div><div>the Black Panthers' demands, learned by heart by the Carter children: the political tradition Starr grows into.</div>
+    <div>Jordans &amp; Fresh Prince</div><div>shared culture between Starr, Khalil and Chris; Will moving between two worlds mirrors Starr.</div>
+  </div>
+</section>
+
+
+<footer>LK E1 Horlacher · Abitur 2028</footer>
+</div>
+</body>
+</html>
